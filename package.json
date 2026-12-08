@@ -32,7 +32,8 @@
           "`minute`",
           "`hour`",
           "`day`",
-          "`week`"
+          "`week`",
+          "`month` (the average Gregorian month: 365.2425 / 12 days)"
         ]
       }
     ]

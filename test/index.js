@@ -21,4 +21,7 @@ tester.describe("checking the values", test => {
     test.it("check week", () => {
         test.expect(ms.week).toBe(1 * 1000 * 60 * 60 * 24 * 7);
     });
+    test.it("check month", () => {
+        test.expect(ms.month).toBe(1 * 1000 * 60 * 60 * 24 * 365.2425 / 12);
+    });
 });

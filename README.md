@@ -55,6 +55,7 @@ The library exports an object containing the number of milliseconds for the foll
  - `hour`
  - `day`
  - `week`
+ - `month` (the average Gregorian month: 365.2425 / 12 days)
 
 ## :question: Get Help
 
