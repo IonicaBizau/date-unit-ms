@@ -44,8 +44,6 @@ console.log(dateUnitMs.week);
 
 ## :memo: Documentation
 
-### exports
-
 The library exports an object containing the number of milliseconds for the following date units:
 
 
